@@ -1,0 +1,71 @@
+{
+  "_instructions": "Edit the text between quotes. Use {name} where you want the user's name to appear.",
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com/in/maximilianlesek/",
+    "instagram": "https://www.instagram.com/lesekmaximilian/",
+    "youtube": "https://www.youtube.com/@MaximilianLesek"
+  },
+  "timer": {
+    "label": "Special offer expires in:",
+    "button": "Get Started"
+  },
+  "hero": {
+    "image": "/logo.png",
+    "headline": "Your Path to Success",
+    "description": "{name}, based on your quiz results, we've designed this exclusive path for you."
+  },
+  "bookingCta": {
+    "title": "Make your first step the right one",
+    "subtitle": "Stop guessing. Start building.",
+    "button": "Book a 15-minute call",
+    "link": "https://cal.com/forms/32e204df-7c22-4872-bae1-afd0291b88d1",
+    "notReadyText": "Not ready?",
+    "notReadyLink": "Join our free newsletter instead."
+  },
+  "youtube": {
+    "heading": "Watch Latest Content",
+    "subheading": "Learn more about our strategies and success stories.",
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "button": "Subscribe on YouTube",
+    "channelUrl": "https://www.youtube.com/@MaximilianLesek"
+  },
+  "testimonials": {
+    "heading": "Trusted by hundreds of professionals",
+    "items": [
+      {
+        "quote": "Had the opportunity to work with Maximilian Lesek he built one of the cleanest CRMs I've seen, and faster than I expected. I had a 7 day deadline to get this done in ClickUp, and he delivered in 5, plus added a few bonus features I didn't even ask for. His insight and knowledge around CRMs is genuinely business changing.",
+        "name": "Tre Alvarado",
+        "role": "Business Owner"
+      },
+      {
+        "quote": "We thought we were using ClickUp before, but from the first meeting he walked us through what was actually possible. We had someone spending 40-60% of time on PM, and with FloClick, turned that into 5-10 minutes daily. We'll be working with FloClick again.",
+        "name": "Trevor",
+        "role": "Marketing Agency Owner"
+      },
+      {
+        "quote": "Maximilian's expertise in ClickUp is unmatched. He transformed our chaotic workflow into a streamlined system that saves us hours every week. Highly recommended for any business looking to scale.",
+        "name": "Sarah Mitchell",
+        "role": "Operations Director"
+      }
+    ]
+  },
+  "finalCta": {
+    "heading": "Ready to break through, {name}?",
+    "subheading": "Get instant access and start seeing results within weeks.",
+    "button": "Get Started",
+    "notReadyLink": "Not ready? Join our free newsletter instead."
+  },
+  "loading": {
+    "messages": [
+      "Analyzing your responses...",
+      "Identifying your invisible wall...",
+      "Building your personalized fix...",
+      "Curating the right solution...",
+      "Finalizing your path forward..."
+    ],
+    "suspenseFallback": "Loading..."
+  },
+  "labels": {
+    "footer": "Powered by Adrien Ninet"
+  }
+}

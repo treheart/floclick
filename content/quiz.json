@@ -1,0 +1,140 @@
+{
+  "_instructions": "Edit the text between quotes. Use {name} where you want the user's name to appear.",
+  "nameInput": {
+    "heading": "Before we start — what is your name?",
+    "label": "First name:",
+    "placeholder": "Enter your first name",
+    "emailLabel": "Email:",
+    "emailPlaceholder": "Enter your email",
+    "button": "Start Assessment"
+  },
+  "q1_teamSize": {
+    "question": "What's your current team size?",
+    "options": [
+      {
+        "label": "1-4 employees (Solo/Micro)",
+        "value": "1-4"
+      },
+      {
+        "label": "5-20 employees (Growing)",
+        "value": "5-20"
+      },
+      {
+        "label": "21-50 employees (Scaling)",
+        "value": "21-50"
+      },
+      {
+        "label": "50+ employees (Established)",
+        "value": "50+"
+      }
+    ]
+  },
+  "q2_bottleneck": {
+    "question": "What is slowing you down the most right now?",
+    "options": [
+      {
+        "label": "Internal chaos — things slip through cracks, team's not aligned",
+        "value": "A"
+      },
+      {
+        "label": "Deals dying on the vine — proposals sit too long, leads go cold",
+        "value": "B"
+      },
+      {
+        "label": "Clients going quiet — no proactive reporting, retention feels reactive",
+        "value": "C"
+      }
+    ]
+  },
+  "pathA": {
+    "q3_tools": {
+      "question": "Which tools are you currently using for operations?",
+      "options": [
+        {
+          "label": "Spreadsheets / Manual emails",
+          "value": "manual"
+        },
+        {
+          "label": "Asana / Trello / Monday (Basic)",
+          "value": "basic_pm"
+        },
+        {
+          "label": "ClickUp / Jira (Advanced)",
+          "value": "advanced_pm"
+        }
+      ]
+    }
+  },
+  "pathB": {
+    "q3_tools": {
+      "question": "How do you currently handle proposals and follow-ups?",
+      "options": [
+        {
+          "label": "Manually writing emails & PDFs",
+          "value": "manual_proposals"
+        },
+        {
+          "label": "PandaDoc / DocuSign (esgin only)",
+          "value": "esign_tools"
+        },
+        {
+          "label": "CRM Automation (HubSpot/Salesforce)",
+          "value": "crm_automation"
+        }
+      ]
+    }
+  },
+  "pathC": {
+    "q3_tools": {
+      "question": "How do you handle client reporting and reviews?",
+      "options": [
+        {
+          "label": "We wait for them to ask",
+          "value": "reactive"
+        },
+        {
+          "label": "Manual monthly reports",
+          "value": "manual_reports"
+        },
+        {
+          "label": "Automated dashboards",
+          "value": "automated"
+        }
+      ]
+    }
+  },
+  "q4_urgency": {
+    "question": "How urgent is solving this for you?",
+    "options": [
+      {
+        "label": "Critical - We need to fix this ASAP",
+        "value": "critical"
+      },
+      {
+        "label": "High - It's hurting our growth",
+        "value": "high"
+      },
+      {
+        "label": "Medium - It's annoying but manageable",
+        "value": "medium"
+      }
+    ]
+  },
+  "q5_budget": {
+    "question": "What would fixing this be worth to you monthly?",
+    "options": [
+      {
+        "label": "Less than $1,000/mo",
+        "value": "<1k"
+      },
+      {
+        "label": "$1,000 - $5,000/mo",
+        "value": "1k-5k"
+      },
+      {
+        "label": "$5,000+/mo",
+        "value": "5k+"
+      }
+    ]
+  }
+}

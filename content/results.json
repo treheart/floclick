@@ -1,0 +1,107 @@
+{
+  "_instructions": "Edit the text between quotes. Use {name} where you want the user's name to appear. Do not change the keys or remove punctuation.",
+  "labels": {
+    "bottleneckType": "Your Core Bottleneck",
+    "capabilityProfile": "Your Business Health Profile",
+    "basedOnAnswers": "Based on your answers, {name}:",
+    "ctaHeading": "Ready to fix this, {name}?",
+    "ctaSubheading": "Get the system designed to eliminate this bottleneck",
+    "emailPlaceholder": "Enter your email",
+    "getLearningPathButton": "See The Solution",
+    "loadingButton": "Loading...",
+    "newsletterLink": "No thanks, just send me the newsletter",
+    "subscribingButton": "Subscribing...",
+    "suspenseFallback": "Analyzing your answers..."
+  },
+  "pathResults": {
+    "A": {
+      "title": "Operations Chaos",
+      "image": "/operational-chaos.png",
+      "subtitle": "The #1 thing killing your team's efficiency",
+      "description": "Your team is leaking time on manual work and miscommunication. Things are slipping through the cracks because you lack a centralized nervous system for your operations. You're trading bandwidth for growth, which isn't sustainable.",
+      "tags": [
+        "#Operations",
+        "#PMSystems",
+        "#Automation",
+        "#Onboarding"
+      ],
+      "insights": [
+        "Internal chaos is causing things to slip through the cracks",
+        "Your team is not aligned, wasting time on status checks",
+        "Manual processes are eating up valuable bandwidth",
+        "You need a centralized system to orchestrate your work"
+      ]
+    },
+    "B": {
+      "title": "Revenue Leakage",
+      "image": "/moneyy.png",
+      "subtitle": "The hidden drain on your pipeline",
+      "description": "You're losing deals you should be winning because your follow-up and proposal process is too slow or manual. Leads are going cold while you're busy delivering work. You need to automate the chase so you can focus on the close.",
+      "tags": [
+        "#Sales",
+        "#Automation",
+        "#CRM",
+        "#Revenue"
+      ],
+      "insights": [
+        "Deals are dying on the vine due to slow follow-up",
+        "Manual proposal creation is a bottleneck",
+        "Leads go cold before you can close them",
+        "You need an automated system to nurture and convert"
+      ]
+    },
+    "C": {
+      "title": "Client Retention Risk",
+      "image": "/client-retention.png",
+      "subtitle": "Why your clients might leave quietly",
+      "description": "Your clients don't see the full value you provide because you're not reporting on it proactively. Silence breeds doubt. By the time they ask 'what did we accomplish?', it's often too late. You need to turn retention into an automated offense.",
+      "tags": [
+        "#Retention",
+        "#Reporting",
+        "#ClientSuccess",
+        "#LTV"
+      ],
+      "insights": [
+        "Clients are going quiet because they don't see value",
+        "Retention feels reactive instead of proactive",
+        "Lack of visibility is creating client doubt",
+        "You need automated reporting to prove your worth"
+      ]
+    }
+  },
+  "personalizedInsights": {
+    "A": {
+      "manual": {
+        "text": "Relying on spreadsheets is risky at your scale. You need a dedicated PM tool."
+      },
+      "basic_pm": {
+        "text": "Basic tools are fine for starting, but you're outgrowing them. Time to upgrade."
+      },
+      "advanced_pm": {
+        "text": "You have the tools, but maybe not the workflow. Optimization is key."
+      }
+    },
+    "B": {
+      "manual_proposals": {
+        "text": "Manual proposals are the biggest friction point in your sales cycle."
+      },
+      "esign_tools": {
+        "text": "eSign is good, but full automation would save you hours per deal."
+      },
+      "crm_automation": {
+        "text": "Great stack, now focus on refining the automated sequences."
+      }
+    },
+    "C": {
+      "reactive": {
+        "text": "Waiting for clients to ask is a recipe for churn. Get ahead of it."
+      },
+      "manual_reports": {
+        "text": "Manual reporting is tedious and often skipped. Automate it."
+      },
+      "automated": {
+        "text": "You're on the right track, ensure the data tells a compelling story."
+      }
+    }
+  }
+}
