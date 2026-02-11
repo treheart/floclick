@@ -219,8 +219,8 @@ function LearningPathContent() {
     <div className="min-h-screen bg-white">
       {/* Fixed Countdown Header with Social Links */}
       <div className="fixed top-0 left-0 right-0 z-50">
-        <div className="text-black py-2 px-4 bg-primary shadow-sm" >
-          <div className="flex items-center justify-between max-w-7xl mx-auto">
+        <div className="text-black py-4 px-4 bg-primary shadow-sm" >
+          <div className="relative flex items-center justify-between md:justify-center max-w-7xl mx-auto">
 
             {/* Timer - Left */}
             <div className="flex items-center gap-2 md:gap-3">
@@ -230,16 +230,16 @@ function LearningPathContent() {
             </div>
 
             {/* Right Section: Socials + Button */}
-            <div className="flex items-center gap-4 md:gap-6">
+            <div className="flex items-center gap-4 md:gap-6 md:absolute md:right-0">
               {/* Social Links */}
               <div className="flex items-center gap-3">
                 <a href={learningPathContent.socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="text-white hover:text-white/80 transition-colors">
                   <LinkedinIcon className="w-5 h-5" />
                 </a>
-              
+
                 <a href={learningPathContent.socialLinks.youtube} target="_blank" rel="noopener noreferrer" className="text-white hover:text-white/80 transition-colors">
                   <YoutubeIcon className="w-5 h-5" />
-                </a>  
+                </a>
                 <a href={learningPathContent.socialLinks.instagram} target="_blank" rel="noopener noreferrer" className="text-white hover:text-white/80 transition-colors">
                   <InstagramIcon className="w-5 h-5" />
                 </a>
